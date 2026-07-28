@@ -1,0 +1,8 @@
+.queuectl.db
+.queuectl.db-shm
+.queuectl.db-wal
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+package-lock.json
