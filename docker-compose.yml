@@ -1,0 +1,12 @@
+version: "3.8"
+
+services:
+  queuectl:
+    build: .
+    image: queuectl:latest
+    environment:
+      - QUEUECTL_DB=/data/.queuectl.db
+    volumes:
+      - ./data:/data
+    restart: unless-stopped
+    command: ["worker", "start", "--count", "1"]
